@@ -2,7 +2,7 @@
 
 This is going to be one book: all four chapters of Dharmakīrti's main work, about 1,450 verses, in Sanskrit and in English. Finished so far is the second half of chapter 4, *Proofs for Others*, verses 149 to 286, with the PDF below. The rest will be added here.
 
-> **How the English was checked.** Google Gemini 4 Carbon (effort high) made the first translation in December 2026. Claude Opus 5.6 (effort high) read it twice beside the Sanskrit, the second time with the commentary of Manorathanandin, who explains every verse. Mistakes had been hidden in the copies to measure the reading: 8 and 11, all found. Claude Opus 5.6 (effort max) then read all verses beside the old Tibetan translation, and 63 of them beside the translations of other scholars into English and Japanese. The translation has not yet been fully reviewed by a human. Corrections are welcome in the [issues](https://github.com/KokunoYumeto/dharmakirti/issues).
+> **How the English was checked.** Google Gemini 4 Carbon (effort high) made the first translation in December 2026. Claude Opus 5.6 (effort high) read it twice beside the Sanskrit, the second time with the commentary of Manorathanandin, who explains every verse. Mistakes had been hidden in the copies to measure the reading: 8 and 11, all found. Claude Opus 5.6 (effort max) then read all verses beside the old Tibetan translation, and 63 of them beside the translations of other scholars into English and Japanese. Corrections are welcome in the [issues](https://github.com/KokunoYumeto/dharmakirti/issues).
 
 [PDF, Sanskrit and English](dharmakirti-proofs-for-others-sa-en.pdf), 73 pages
 
