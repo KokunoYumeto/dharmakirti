@@ -1,52 +1,46 @@
 # प्रमाणवार्त्तिकम् · Dharmakīrti, *Pramāṇavārttika*
 
-This is going to be one book: all four chapters of Dharmakīrti's main work, about 1,450 verses, in Sanskrit and in English. Finished so far is the second half of chapter 4, *Proofs for Others*, verses 149 to 286, with the PDF below. The rest will be added here.
+All four chapters of Dharmakīrti's main work, in Sanskrit and in English: 1,452 verses, and two more from a commentary that older counts include.
 
-> **How the English was checked.** Google Gemini 4 Carbon (effort high) made the first translation in December 2026. Claude Opus 5.6 (effort high) read it twice beside the Sanskrit, the second time with the commentary of Manorathanandin, who explains every verse. Mistakes had been hidden in the copies to measure the reading: 8 and 11, all found. Claude Opus 5.6 (effort max) then read all verses beside the old Tibetan translation, and 63 of them beside the translations of other scholars into English and Japanese. Corrections are welcome in the [issues](https://github.com/KokunoYumeto/dharmakirti/issues).
+[**Read the book (PDF, 393 pages)**](dharmakirti-pramanavarttika-sa-en.pdf)
 
-[PDF, Sanskrit and English](dharmakirti-proofs-for-others-sa-en.pdf), 67 pages
+> **An edition made by AI, not yet fully reviewed by a human reader.** Google Gemini 4 Carbon (effort high) made the first English translation. OpenAI Codex, GPT-6.3 Astra (effort ultra), worded every verse anew against the Sanskrit, the old commentaries, and the Tibetan, compared the result with earlier translations, and wrote the notes. Claude Opus 5.6 put the Sanskrit text together at the beginning (effort max) and read the finished book at the end (effort high, decisions at effort max): 36 mistakes had been hidden in the copies for this reading, and all were found. [How the edition was made](how-it-was-made/) has the steps, the first translation, every change, and the findings. Corrections are welcome in the [issues](https://github.com/KokunoYumeto/dharmakirti/issues).
 
-What does a proof have to say aloud when it is meant for somebody else? What may the listener demand of it, and what makes a reason a reason? Dharmakīrti, who lived in India in the sixth or seventh century, asks this in the last chapter of his main work, the *Pramāṇavārttika*. For the Buddhist schools of India and Tibet it became the book on logic, and the other schools of India had to answer it. The finished part is the second half of that chapter, 138 verses, in Sanskrit, in Latin letters, and in English. 214 notes tell the argument in plain words, and now and then in the symbols of today's logic, so that the book can be read without any knowledge of Sanskrit.
+Dharmakīrti lived in India in the sixth or seventh century. He asks when we may trust what we think: what we see when we see blue, what a word like "cow" stands for if no two cows are the same, when one thing proves another, whom we can rely on in matters that nobody can see, and how much of an argument has to be said aloud to convince somebody else. For the Buddhist schools of India and Tibet his book became the book on logic and knowledge, and the other schools of India had to answer it.
 
-Some places to begin with:
+| Chapter | Verses | What it is about |
+|---|---|---|
+| I. Inference for oneself | 340 | three kinds of reasons; why smoke proves fire; what words refer to; whether the Veda can be authoritative because nobody wrote it |
+| II. Establishing a means of knowledge | 285 | what makes somebody a person to rely on; whether mind depends on the body; the four truths |
+| III. Perception | 539 | two kinds of things to be known; seeing without words; whether cognition knows itself |
+| IV. Inference for others | 286 | what a thesis is; what a proof has to say; the tie between a reason and what it proves |
 
-| Verses | |
-|---|---|
-| 152–162 | Is a whole more than its parts? Two lumps of clay are weighed, pressed together, and weighed again. |
-| 190–194 | What the word "only" does in a sentence: "Caitra is an archer," "Pārtha is the archer," "A lotus is blue." |
-| 195–206 | Why it is not enough that two things have never been seen apart. There has to be a tie between them, and there are just two kinds of ties. |
-| 207–224 | "The living body has a self, because it breathes." Why this proves nothing. |
-| 225–236 | How one can say "not" of what does not exist. |
-| 240 | Many observations without an exception do not make a law: the diamond. |
-| 248–257 | Smoke proves fire. And the anthill that seems to smoke? |
-| 260–279 | What we do when we say that something is not there, and how we know it. |
-| 280–285 | Why things need no cause to perish. |
-| 286 | A farewell to the reader. |
+Some places to begin with: I.1–38 (why smoke proves fire), II.33 (the vultures), II.88–90 (can atoms touch?), III.57–58 (two people run after a gleam), III.327–332 (light, and knowing that one knows), IV.190–194 (what the word "only" does), IV.253–257 (smoke, and the anthill that seems to smoke).
 
 ## Earlier translations
 
-The first 148 verses of the chapter were translated by Tom J. F. Tillemans (*Dharmakīrti's Pramāṇavārttika*, volume 1, Vienna 2000); the finished part begins where his ends. Of the part printed here there are, in English, verses 202 to 206 by Shōryū Katsura (1992), 205 to 207, 258, and 259 by Motoi Ono (1999), and 205, 206, 208 to 210, and 212 by Vincent Eltschinger and Isabelle Ratié (2013). In Japanese the whole chapter exists after the Tibetan (Tsultrim Kelsang Khangkar and Takashi Fujinaka, 2013), and the journal [*Prajñākaragupta Studies*](https://www.jstage.jst.go.jp/browse/prajnakaragupta) has been publishing critical texts with translations since 2021: 149 to 163 by Akito Yokoyama, 195 to 197 by Eiko Kodama, 218 to 224 by Toshikazu Watanabe, 260 to 279 by Masahiro Inami, 280 to 285 by Masamichi Sakai; before that, 189 to 194 by Inami and others (2005). We read what is open to everybody and set ours beside it. Where they were right against us, the text and the notes say so with their names: "not small" was a misprint for "small" in verse 160 (Yokoyama), "barrenness" for "stupidity" in verse 223 (Watanabe). By machine there is an English of the whole work but its last verse, made by Gemini 3.8 Flash for the library [Pramāṇa](https://indike.org/pramana/in.bauddha.sanskrit.darsana.pramana.dharmakirti.pramanavarttika~en-mt) (8 November 2026, unrevised); we read its version of these verses beside ours when ours was finished, and nothing had to be changed. No other complete English translation of these 138 verses is known to us (searched on 30 and 31 December 2026; the places and what we could not see are listed in the book).
+Large parts of the work have been translated by scholars, often with much more of the commentaries than is given here. In English: I.1–38 with Dharmakīrti's own commentary by Richard P. Hayes and Brendan S. Gillon (1991) and by Gillon and Hayes (2008); I.1–51 by Satkari Mookerjee and Hojun Nagasaki (1964); I.40–91 by Vincent Eltschinger, John Taber, Michael Torsten Much, and Isabelle Ratié (2018); I.312–340 by Eltschinger, Helmut Krasser, and Taber (2012); chapters I and II with Gorampa's commentary by Gavin Kilty; chapter II by Masatoshi Nagatomi (dissertation, 1957) and, as rGyal tshab rje explains it, by Roger R. Jackson (1993); II.1–57 by Hayes (draft, 2004); II.34–72 by Eli Franco (1997); II.190–216 by Cristina Pecchia (2015); much of II.220–257 by Eltschinger and Ratié (2013); passages from chapters I to III, among them III.194–224, by John D. Dunne (2004); III.1–63 by Franco and Miyako Notake (2014); III.239–248 and III.288–366 by Alexander Yiannopoulos and Dunne (2020); III.425–484 by King Chung Lo (2018); IV.1–148 by Tom J. F. Tillemans (2000). In French: I.213–268 by Eltschinger (2007). In Japanese: chapter III by Hiromasa Tosaki (1979 and 1985), and all four chapters with rGyal tshab's commentary by Tsultrim Kelsang Khangkar and Takashi Fujinaka. By machine there is an English of the whole in the library [Pramāṇa](https://indike.org/pramana/in.bauddha.sanskrit.darsana.pramana.dharmakirti.pramanavarttika~en-mt) (Gemini 3.8 Flash, 8 November 2026, unrevised). The book has a chapter that says for each passage who translated it and which of these works we could read beside ours; [studies.tsv](studies.tsv) lists 177 translations and studies with links.
 
 ## What is here
 
 | File | |
 |---|---|
-| [verses.tsv](verses.tsv) | the 138 verses: Sanskrit in Devanagari and in Latin letters, English |
-| [notes.tsv](notes.tsv) | 214 notes, each with the words on which it hangs |
-| [readings.tsv](readings.tsv) | 106 places where the witnesses of the text differ |
-| [glossary.tsv](glossary.tsv) | 80 words that carry the argument |
-| [sections.tsv](sections.tsv) | the 15 sections with their guides |
-| [reader/](reader/) | the LaTeX source of the book; compile `main.tex` with pdfLaTeX, three times |
-| [translation-20261230/](translation-20261230/) | how the English was made: instructions, findings of the readers, every change |
+| [dharmakirti-pramanavarttika-sa-en.pdf](dharmakirti-pramanavarttika-sa-en.pdf) | the book: reading guide, Sanskrit in Devanagari and in Latin letters, English, 1,314 notes, glossary, earlier translations, sources. Every verse is linked to its translation and its note, and back |
+| [verses.tsv](verses.tsv) | all verses: Sanskrit, transliteration, English |
+| [notes.tsv](notes.tsv) | the notes |
+| [glossary.tsv](glossary.tsv) | 282 entries with the verses in which the words can be tested |
+| [readings.tsv](readings.tsv) | the 318 lines in which our Sanskrit leaves the electronic text from which it started, each with its source |
+| [studies.tsv](studies.tsv) | translations and studies, with what each has |
+| [reader/](reader/) | the LaTeX source; compile `main.tex` with pdfLaTeX, three times |
+| [how-it-was-made/](how-it-was-made/) | the record of the work |
+| [proofs-for-others/](proofs-for-others/) | the first part, published in December 2026: chapter IV, verses 149 to 286, with its own notes ([PDF](dharmakirti-proofs-for-others-sa-en.pdf)). The book above replaces it |
 
-To translate the book into another language, start from `verses.tsv` and `notes.tsv`; in the LaTeX source the texts stand in `body.tex`, `notes.tex`, `words.tex`, `readings.tex`, `front.tex`, and `backmatter.tex`.
+To translate the book into another language, start from `verses.tsv` and `notes.tsv`, or from the files in `reader/`; the last chapter of the book explains how.
 
 ## Where the Sanskrit comes from
 
-The text was put together from three digital editions: the verses in Manorathanandin's commentary (edited by Rāhula Sāṅkṛtyāyana, Patna 1938 to 1940; digital text of [SARIT](https://github.com/sarit/SARIT-corpus), principal investigator Birgit Kellner, CC BY-SA 4.0), the edition of Yūsho Miyasaka (1971/72; digital text by Motoi Ono in [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html), CC BY-NC-SA 4.0), and the text of the Digital Sanskrit Buddhist Canon (also in GRETIL, CC BY-NC-SA 4.0). Beside them were read the Tibetan translation in the Tengyur of Derge ([digital text by Esukhia and Barom Theksum Choling](https://github.com/Esukhia/derge-tengyur), public domain) and, for 51 verses, the critical texts in *Prajñākaragupta Studies*. From all of these only the old text and single readings are used, each with its source.
+The starting points are two electronic texts by Motoi Ono in [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html): chapter I with the author's own commentary after Raniero Gnoli (Rome 1960), and chapters II to IV after Yūsho Miyasaka (1971–72). Beside them stood the text of the Digital Sanskrit Buddhist Canon (also in GRETIL), the commentaries of Manorathanandin, Karṇakagomin, and Prajñākaragupta (edited by Rāhula Sāṅkṛtyāyana; electronic texts of [SARIT](https://github.com/sarit/SARIT-corpus), principal investigator Birgit Kellner), twenty-seven later Sanskrit works in which quotations were looked for, and the Tibetan translation in the Tengyur of Derge ([electronic text by Esukhia and Barom Theksum Choling](https://github.com/Esukhia/derge-tengyur)). Of the 2,912 half verses, 2,594 have the letters of Ono's texts. At twelve places a word comes to us through a modern scholar, who is named in the note, and seven readings are our own conjectures.
 
 ## Rights
 
-The works of Dharmakīrti and his old commentators are in the public domain. Where we hold rights, in the AI-produced translation, notes, corrections, and typesetting, they are dedicated to the public domain under CC0 1.0. The outlines of the Devanagari letters in `reader/sa-glyphs.tex` come from the typeface Shobhika of the Indian Institute of Technology Bombay and stay under the SIL Open Font License 1.1, whose text stands in that file. This edition is published for educational, non-profit purposes, and we claim no rights we do not hold. If you hold rights in this work and object to its publication here, please open a GitHub issue and we will take it down.
-
-Generated under the coordination of Floris Alderliefste. Sanskrit text put together from three digital editions, glossary, and first English translation by Google Gemini 4 Carbon (effort high). English read twice beside the Sanskrit by Anthropic Claude Opus 5.6 (effort high). Notes by Claude Opus 5.6 (effort extra high). Comparison with the Tibetan translation and with the work of other scholars, corrections, and typesetting by Claude Opus 5.6 (effort max).
+The works of Dharmakīrti and his old commentators are in the public domain. Where we hold rights, in the AI-produced editing, translation, notes, corrections, and typesetting, they are dedicated to the public domain under CC0 1.0. The electronic texts named above have licenses of their own (GRETIL: CC BY-NC-SA 4.0; SARIT: CC BY-SA 4.0), which cover what their makers added to the old words; none of that is reproduced here. The outlines of the Devanagari letters in `reader/sa-glyphs.tex` come from the typeface Shobhika of the Indian Institute of Technology Bombay and stay under the SIL Open Font License 1.1, whose text stands in that file. This edition is published for educational, non-profit purposes, and we claim no rights we do not hold. If you hold rights in this work and object to its publication here, please open a GitHub issue and we will take it down.

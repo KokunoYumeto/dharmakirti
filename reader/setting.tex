@@ -1,0 +1,120 @@
+% Reader design and cross-references. The two scripts are ordinary text in the source.
+
+\usepackage[a4paper,left=23mm,right=23mm,top=25mm,bottom=24.5mm,headheight=16pt,headsep=13pt,footskip=29pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,textcomp}
+\usepackage[scaled=.98]{XCharter}
+\usepackage[english]{babel}
+\usepackage{etoolbox,needspace,array,booktabs,xcolor,fancyhdr,ragged2e}
+\usepackage[protrusion=true,expansion=false]{microtype}
+\usepackage[unicode,colorlinks=true,bookmarksopen=true,bookmarksopenlevel=0,pdfpagemode=UseOutlines,hypertexnames=false,hyperfootnotes=false]{hyperref}
+\usepackage{bookmark}
+\usepackage[user,abspage]{zref}
+\usepackage{devasource}
+\input{glyphtounicode}\pdfgentounicode=1
+\definecolor{Ink}{HTML}{152F39}\definecolor{Sea}{HTML}{155771}\definecolor{Ochre}{HTML}{85491D}\definecolor{Faint}{HTML}{677980}\definecolor{Hairline}{HTML}{C2D0D1}\definecolor{Dim}{HTML}{425860}
+\hypersetup{linkcolor=Sea,urlcolor=Sea,citecolor=Sea}
+% Each composite IAST letter carries its Unicode spelling (ActualText). The Devanagari is ordinary Unicode text in the
+% source. Its letter shapes stand in sa-glyphs.tex, syllable by syllable (devasource.sty, glyphsource.sty).
+\newcommand{\Actual}[2]{\leavevmode\pdfliteral page{/Span<</ActualText<FEFF#1>>>BDC}#2\pdfliteral page{EMC}}
+\input{sa-glyphs}
+% Every Devanagari word also carries its plain Unicode text, worked out here from the bytes of the source (E0 A4 80 to
+% E0 A5 BF are U+0900 to U+097F), so that it can be searched and copied in every reader.
+\makeatletter
+\expandafter\def\csname DH@48\endcsname{0}\expandafter\def\csname DH@49\endcsname{1}\expandafter\def\csname DH@4A\endcsname{2}\expandafter\def\csname DH@4B\endcsname{3}
+\expandafter\def\csname DH@58\endcsname{4}\expandafter\def\csname DH@59\endcsname{5}\expandafter\def\csname DH@5A\endcsname{6}\expandafter\def\csname DH@5B\endcsname{7}
+\def\DH@a#1#2#3#4#5#6{\ifx\relax#1\else 09\csname DH@#4#5\endcsname#6\expandafter\DH@a\fi}
+\newcommand{\DHex}[1]{\expandafter\DH@a\pdfescapehex{\detokenize{#1}}\relax\relax\relax\relax\relax\relax}
+% A word is set as one object: the runs of its syllables are collected (devasource.sty finds the syllables), and the whole
+% carries one text. So both the order of the letters and the spaces are right in every program that reads the PDF.
+\newcount\DW@x \newbox\DW@box \def\DW@empty{}
+\def\DW@add#1#2#3{\xdef\DW@run{\DW@run q 1 0 0 1 \the\DW@x\space 0 cm BT /G 1000 Tf #3 ET Q }\global\advance\DW@x#1\relax}
+\def\DW@syllable#1{\edef\DW@name{GS@a@SA@#1}\ifcsname\DW@name\endcsname\expandafter\expandafter\expandafter\DW@add\csname\DW@name\endcsname
+ \else\PackageError{setting}{Syllable #1 has no outline}{Run deva_tex.py on the text again.}\fi}
+\def\DW@make#1{\begingroup\GlyphFace{SA}\gdef\DW@run{}\global\DW@x\z@\setbox\DW@box\hbox{\let\DV@set\DW@syllable#1\relax}%
+ \GS@margin=.9\dimexpr\f@size\p@\relax
+ \setbox\GS@box\hbox{\kern\GS@margin\vrule\@width\z@\@height1.5\dimexpr\f@size\p@\relax\@depth.9\dimexpr\f@size\p@\relax
+  \pdfliteral{q \GS@scale 0 0 \GS@scale 0 0 cm /Span << /ActualText <FEFF\DHex{#1}\DSpace> >> BDC \DW@run EMC Q}\kern\GS@margin}%
+ \GS@size=\dimexpr\f@size\p@*\DW@x/1000+2\GS@margin\relax\wd\GS@box=\GS@size
+ \immediate\pdfxform resources{/Font << /G \csname GS@font@SA@0\endcsname\space 0 R >>}\GS@box
+ \expandafter\xdef\csname\DW@key\endcsname{\noexpand\GS@word@box{\the\pdflastxform}{\the\GS@size}}\endgroup}
+\def\DWord#1{\edef\DW@key{DW@\f@size @\DSpace @\DHex{#1}}\ifcsname\DW@key\endcsname\else\DW@make{#1}\fi\csname\DW@key\endcsname}
+\def\DMore#1 #2\DStop{\if\relax\detokenize{#2}\relax\def\DSpace{}\else\def\DSpace{0020}\fi\DWord{#1}\if\relax\detokenize{#2}\relax\else\hskip .29em plus .08em minus .05em\DMore#2\DStop\fi}
+\makeatother
+\DeclareRobustCommand{\SA}[1]{\leavevmode\DMore#1 \DStop}
+\makeatletter
+\newcommand{\DevaDigit}[1]{\ifcase#1\SA{०}\or\SA{१}\or\SA{२}\or\SA{३}\or\SA{४}\or\SA{५}\or\SA{६}\or\SA{७}\or\SA{८}\or\SA{९}\fi}
+\def\DevaDigits#1{\ifx#1\relax\else\DevaDigit{#1}\expandafter\DevaDigits\fi}
+\newcommand{\DPage}{\edef\tmp{\thepage}\expandafter\DevaDigits\tmp\relax}
+\newcommand{\Place}[1]{\Hy@raisedlink{\hypertarget{#1}{}}\zref@labelbyprops{#1}{abspage}}
+\newcommand{\Folio}[1]{\zref@extractdefault{#1}{abspage}{0}}
+\makeatother
+\makeatletter
+\newcommand{\Uni}[2]{\def\UNIwhat{\Actual{#1\UNIspace}{#2}}\futurelet\UNInext\UNIcall}
+\def\UNIcall{\ifx\UNInext\@sptoken\def\UNIspace{0020}\else\def\UNIspace{}\fi\UNIwhat}
+\makeatother
+\newcommand{\DotB}[1]{\setbox0\hbox{#1}#1\llap{\hbox to\wd0{\hss\raisebox{-.40ex}[0pt][0pt]{\rule{.09em}{.088em}}\hss}}}
+\input{letters}
+\newcommand{\Go}[2]{\hyperlink{#1}{\color{Sea}#2}}
+\newcommand{\ToPage}[1]{\Go{#1}{\Folio{#1}}}
+\newcommand{\Bar}{\par{\color{Hairline}\hrule height .55pt}}
+\newcommand{\Small}[1]{{\sffamily\fontsize{9}{12}\selectfont #1}}
+\newcommand{\Major}[1]{{\fontsize{22}{27}\selectfont\color{Ink}#1\par}}
+\newcommand{\Sign}[1]{{\sffamily\fontsize{9.5}{12}\selectfont\color{Ochre}#1\par}}
+\newcommand{\BodySize}{\fontsize{11.8}{17}\selectfont}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0pt}\tolerance=1200\emergencystretch=2em
+\raggedbottom\widowpenalty=10000\clubpenalty=10000
+\setlength{\RaggedRightRightskip}{0pt plus 3em}
+\def\UrlBreaks{\do\/\do\-\do\.\do\_}\def\UrlBigBreaks{\do\/}
+\renewcommand{\headrulewidth}{0pt}
+\newcommand{\LeftName}{Pramāṇavārttika}
+\newcommand{\RightName}{Dharmakīrti}
+\fancypagestyle{reader}{\fancyhf{}%
+\fancyhead[L]{\Small{\Go{cover}{\LeftName}}}\fancyhead[R]{\Small{\color{Dim}\RightName}}%
+\fancyfoot[L]{\Small{\Go{contents}{Contents}\qquad\Go{terms}{Glossary}\qquad\Go{sources}{Sources}}}%
+\fancyfoot[R]{\Small{\color{Ink}\thepage}}}
+\fancypagestyle{sanskrit}{\fancyhf{}%
+\fancyhead[L]{{\fontsize{11.5}{13}\selectfont\Go{cover}{\SA{प्रमाणवार्त्तिकम्}}}}\fancyhead[R]{{\fontsize{11.5}{13}\selectfont\color{Dim}\RightName}}%
+\fancyfoot[L]{{\fontsize{11}{14}\selectfont\Go{contents}{\SA{विषयसूची}}\qquad\Go{terms}{\SA{शब्दसूची}}\qquad\Go{sources}{\SA{ग्रन्थसूची}}}}%
+\fancyfoot[R]{{\fontsize{11.5}{14}\selectfont\color{Ink}\DPage}}}
+% A half verse in both scripts on one line. Where the two do not fit side by side, the Latin letters stand below.
+\newdimen\SaCol\newbox\SaDeva\newbox\SaLatin\newdimen\SaEnd\newdimen\SaStart\newdimen\SaLast
+\newcommand{\SaBlock}[1]{\par\vbox{\hsize=\linewidth\raggedright\hyphenpenalty=10000\fontsize{12.9}{19.6}\selectfont\color{Ink}#1\par}\vskip 7.5pt plus 2pt minus 1.5pt}
+\newcommand{\SaTry}[2]{\setbox\SaLatin\hbox{{\fontsize{#1}{13}\selectfont\color{Dim}#2}}\SaStart=\SaCol \ifdim\SaEnd>\SaStart \SaStart=\SaEnd\fi
+ \SaLast=\linewidth \advance\SaLast-\wd\SaLatin \ifdim\SaStart>\SaLast \SaStart=\SaLast\fi}
+\newcommand{\SaPair}[2]{\setbox\SaDeva\hbox{\strut\SA{#1}}\SaCol=.515\linewidth \SaEnd=\wd\SaDeva \advance\SaEnd9pt
+ \SaTry{10.1}{#2}\ifdim\SaStart<\SaEnd \SaTry{9.7}{#2}\fi\ifdim\SaStart<\SaEnd \SaTry{9.3}{#2}\fi
+ \ifdim\SaStart<\SaEnd \typeout{SaPair: below}\noindent\box\SaDeva\par\nobreak\vskip-3pt\noindent\hbox to\linewidth{\hfil\box\SaLatin}\par\vskip 1.5pt
+ \else\noindent\hbox to\linewidth{\rlap{\box\SaDeva}\hskip\SaStart\box\SaLatin\hfil}\par\fi}
+\newcommand{\SaNum}[3]{\leavevmode\Place{sa#1}\llap{\fontsize{11.5}{13}\selectfont\hyperlink{en#1}{\color{Ochre}\SA{#2}}\hskip 3mm}\ifnum#3=1\relax\smash{\rlap{\hskip\linewidth\hskip 3mm\fontsize{10.5}{12}\selectfont\Go{nt#1}{\SA{टीका}}}}\fi}
+\newcommand{\ENum}[3]{\leavevmode\Place{en#1}{\sffamily\fontsize{8.3}{10}\selectfont\hyperlink{sa#1}{\color{Ochre}#2}\ifnum#3=1\relax\kern2pt\Go{nt#1}{\raisebox{.32ex}{\fontsize{7.5}{8}\selectfont n}}\fi}\nobreak\hskip .44em\relax}
+\newcommand{\NewPara}{\par\addvspace{6pt}\noindent}
+\newcommand{\MarginID}[2]{\llap{\normalfont\sffamily\fontsize{8.3}{10}\selectfont\hyperlink{#1}{\color{Ochre}#2}\hskip 3mm}}
+\newcommand{\Note}[3]{\par\addvspace{6pt}{\fontsize{10.65}{14.6}\selectfont\RaggedRight\leavevmode\Place{nt#1}\llap{\sffamily\fontsize{8.3}{10}\selectfont\Go{sa#1}{S}\hskip 2.4mm\hyperlink{en#1}{\color{Ochre}#2}\hskip 3mm}#3\par}}
+% Headings, contents, glossary and editorial matter
+\newcommand{\Lookup}[3]{\par\addvspace{9pt}\noindent\hyperlink{#1}{\hbox to\linewidth{\color{Sea}\fontsize{15.8}{20}\selectfont #2\hfil\Small{#3\quad\Folio{#1}}}}\par\addvspace{8pt}}
+\newcommand{\PageHead}[3]{\clearpage\renewcommand{\RightName}{#2}\Place{#1}\Sign{#2}\vskip 6pt\Major{#3}\vskip 8pt\Bar\vskip 12pt}
+\newcommand{\NavTop}{\par\vskip 6pt{\sffamily\fontsize{8.8}{11}\selectfont\color{Dim}\hbox to\linewidth{\makebox[19mm][l]{Verses} \hfil\makebox[18mm][r]{Sanskrit}\makebox[18mm][r]{English}}}\vskip 4pt\Bar\vskip 4pt}
+\newcommand{\NavRow}[3]{\par\noindent\hbox to \linewidth{\makebox[19mm][l]{\Small{\Go{en#1}{#2}}}{\fontsize{10.7}{13.5}\selectfont #3}\hfil\makebox[18mm][r]{\Small{\ToPage{sa#1}}}\makebox[18mm][r]{\Small{\ToPage{en#1}}}}\par}
+\newcommand{\NavChapter}[2]{\par\needspace{5\baselineskip}\vskip 8pt\noindent{\color{Ink}\bfseries #1}\hfill\Small{\Go{notes#2}{Notes\quad\Folio{notes#2}}}\par\nobreak\vskip 4pt}
+% Keep a heading with its first lines. Do not penalize breaks inside the
+% preceding section or reward breaks at a heading that fits mid-page.
+\newcommand{\Reserve}[1]{\par\penalty0\vskip #1\relax\nobreak\vskip -#1\relax\penalty10000}
+\newcommand{\EnSection}[2]{\Reserve{4.5\baselineskip}\addvspace{13pt}\noindent{\fontsize{14}{18}\selectfont\color{Ink}#2}\hfill\Small{\Go{sa#1}{Sanskrit}}\par\nobreak\vskip 4pt\noindent\ignorespaces}
+\newcommand{\SaChapter}[3]{\clearpage\renewcommand{\RightName}{\SA{#3}}\Place{partsa#1}{\fontsize{13}{18}\selectfont\color{Ochre}\SA{#2}\par}\vskip 3pt{\fontsize{21}{33}\selectfont\color{Ink}\SA{#3}\par}\vskip 6pt\Bar\vskip 13pt}
+\newcommand{\Additional}[1]{\Reserve{8\baselineskip}\vskip 3pt\Bar\nobreak\vskip 6pt{\fontsize{13}{19}\selectfont\color{Ochre}\SA{#1}\par}\nobreak\vskip 5pt}
+\newcommand{\Subhead}[1]{\Reserve{4.5\baselineskip}\addvspace{13pt}\noindent{\fontsize{14}{17}\selectfont\bfseries\color{Ink}#1\par}\nobreak\vskip 4pt}
+\newcommand{\Para}[1]{\par\addvspace{5pt}\noindent#1\par}
+\newcommand{\Gloss}[6]{\par\addvspace{3pt}\vbox{\hsize=\linewidth\Bar\vskip 4pt\noindent\hbox to\linewidth{%
+\vtop{\hsize=44mm\RaggedRight\fontsize{10.7}{13.5}\selectfont\leavevmode\Place{g#1}{\fontsize{12.7}{17.5}\selectfont\color{Ink}#2\strut\par}\emph{#3}\par}%
+\hfil\vtop{\hsize=114mm\RaggedRight\fontsize{10.5}{14.6}\selectfont\strut{\bfseries\color{Ink}#4}\quad #5\par\vskip 2pt{\fontsize{9.3}{12}\selectfont\color{Dim}#6\strut\par}}}}\vskip 3pt}
+\newcommand{\RefEntry}[3]{\par\addvspace{7pt}\begingroup\fontsize{10.6}{14.4}\selectfont\RaggedRight\leavevmode\Place{ref#1}{\bfseries\color{Ink}#2}\quad#3\par\endgroup}
+\newcommand{\ReadRow}[3]{\par\addvspace{4pt}{\fontsize{10.2}{13.9}\selectfont\RaggedRight\leavevmode\Place{v#1}\MarginID{sa#1}{#2}#3\par}}
+
+
+% The short links identify the reading copy, record or passage they open.
+\newcommand{\Study}[4]{\par\addvspace{9pt}\begingroup\fontsize{10.5}{14.2}\selectfont\RaggedRight\leavevmode\Place{ref#1}{\bfseries\color{Ink}#2}\enspace #3\par\nobreak\vskip 1.5pt\noindent{\sffamily\fontsize{9}{12.5}\selectfont #4\par}\endgroup}
+\newcommand{\SourceEntry}[4]{\par\addvspace{9pt}\begingroup\fontsize{10.8}{14.9}\selectfont\RaggedRight\leavevmode\Place{ref#1}{\bfseries\color{Ink}#2}\quad#3\par\nobreak\noindent{\sffamily\fontsize{9}{12.5}\selectfont #4\par}\endgroup}
+\newcommand{\CompareAt}[3]{\par\addvspace{6pt}\begingroup\fontsize{10.75}{14.7}\selectfont\RaggedRight\leavevmode\Place{ear#1}{\color{Ochre}#2}\enspace #3\par\endgroup}
+

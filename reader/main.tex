@@ -1,19 +1,32 @@
-% One of the short works: the English with the original, notes and glossary at the back. Compile with pdfLaTeX, three times.
 \pdfminorversion=7
 \documentclass[11pt]{article}
-\usepackage[a4paper,left=23mm,right=23mm,top=24mm,bottom=22mm,headheight=16pt,headsep=13pt,footskip=27pt]{geometry}
-\input{preamble}
-\renewcommand{\ENtitle}{Dharmakīrti, \emph{Proofs for Others}}
+\input{setting}
+\hypersetup{pdftitle={Pram\unichar{257}\unichar{7751}av\unichar{257}rttika. Sanskrit text and AI English translation},pdfauthor={Dharmak\unichar{299}rti},pdfsubject={Sanskrit and English. AI-edited text, translation and notes}}
 \begin{document}
-\pagestyle{nila}
+\BodySize\pagestyle{reader}
+\bookmark[dest=cover,level=0]{Dharmak\unichar{299}rti   Pram\unichar{257}\unichar{7751}av\unichar{257}rttika}%
 \input{front}
 \input{contents}
-\clearpage
-\input{body}
-\WideText
-\input{notes}
-\input{words}
-
-\input{readings}
-\input{backmatter}
+\input{guide}
+\clearpage\pagestyle{sanskrit}
+\input{sanskrit0}
+\input{sanskrit1}
+\input{sanskrit2}
+\input{sanskrit3}
+\input{sanskrit4}
+\clearpage\pagestyle{reader}
+\input{english0}
+\input{english1}
+\input{english2}
+\input{english3}
+\input{english4}
+\input{notes0}
+\input{notes1}
+\input{notes2}
+\input{notes3}
+\input{notes4}
+\input{terms}
+\input{earlier}
+\input{sources}
+\input{method}
 \end{document}

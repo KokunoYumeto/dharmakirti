@@ -1,0 +1,416 @@
+Words of the Pramāṇavārttika: Sanskrit | English in this book | what it means here (verse numbers of the book)
+Under a word: what the old authors say it means, in their own words, with an English of ours.
+
+
+# What makes known
+pramāṇa | means of knowledge | A cognition that does not deceive, or that brings to light what was not known before (2.1, 2.5). There are two, perception and inference, because there are two things to be known (3.1). The Buddha is said to be one, too (2.7).
+      Dharmakīrti, 2.1: pramāṇam avisaṃvādi jñānam   =   a means of knowledge is a cognition that does not deceive
+      Dharmakīrti, 2.5: ajñātārthaprakāśo vā   =   or: the bringing to light of a thing not known before
+      Dharmakīrti, Nyāyabindu, 1.1: samyagjñānapūrvikā sarvapuruṣārthasiddhiḥ   =   whatever people achieve, right cognition comes before it
+avisaṃvādin, avisaṃvāda, saṃvādin | not deceiving; bears out | What the cognition shows is there when one acts on it (2.1, 3.69, 3.286). The commentator explains the opposite, visaṃvādana, by "cheating."
+      Manorathanandin, on 2.1: visaṃvādanaṃ visaṃvādo vañjanaṃ   =   "visaṃvāda" is misleading, cheating (the print has vañjanaṃ for vañcanaṃ)
+      Dharmottara, on Nyāyabindu 1.1: avisaṃvādakaṃ jñānaṃ samyagjñānam   =   right cognition is cognition that does not deceive
+      Dharmottara, on Nyāyabindu 1.1: loke ca pūrvamupadarśitamartha prāpayat saṃvādakamucyate   =   in ordinary life somebody who lets us get at what they pointed out before is called "saṃvādaka," true to their word
+visaṃvāda | being deceived; being wrong | Said of what looks like perception and isn't (3.300), and of scripture (1.215).
+arthakriyā | effective action | What a thing does and is wanted for, as fire burns and cooks. What is capable of it is real in the highest sense (2.1, 3.3).
+      Dharmakīrti, Nyāyabindu, 1.15: arthakriyāsāmarthyalakṣaṇatvād vastunaḥ   =   for the mark of a real thing is that it is able to do something
+      Dharmakīrti, Hetubindu, 3.14: arthakriyā-yogya-lakṣaṇaṃ hi vastu   =   a real thing is what is fit for effective action
+      Manorathanandin, on 2.1: arthakriyā hi kvacitsvarūpapratipattireva   =   sometimes the "effective action" is nothing but coming to know the thing itself (as with a sound or a picture)
+prāmāṇya, pramāṇatā | being a means of knowledge | How one learns that a cognition is one: in use, by success in acting (2.5).
+prameya, meya | what is to be known | The particular and the general; the general only as another way to know the particular (3.1, 3.53, 3.63).
+phala | result; fruit | In chapter 3 the knowing that comes of a means of knowledge; it is no second thing beside it (3.307, 3.332). Elsewhere the effect of a cause, or the fruit of deeds.
+vyavahāra | everyday dealings; usage | How people think, speak, and act (2.5, 3.160, 4.184).
+niścaya | certainty; judgment | What comes after seeing and settles what has been seen (1.50, 1.57); in a proof, being sure of something (1.15). A single act of it is a judgment (1.49, 1.50).
+vyavasāya, adhyavasāya, avasāya | judging; taking for | Taking one thing to be something; it can be wrong (3.122, 3.360).
+bhrānti, bhrānta | error; mistaken | A mistaken thought can still lead to the thing, as when somebody takes the shine of a jewel for the jewel (3.55, 3.57).
+      Dharmakīrti, Nyāyabindu, 1.6: timirāśubhramaṇanauyānasaṃkṣobhādyanāhitavibhramaṃ   =   not led astray by an eye disease, by fast spinning, by traveling in a boat, by an upset (of the humors)
+saṃśaya, sandeha | doubt | What a reason leaves behind that has only not been seen to fail (1.14, 4.239).
+      Nyāyasūtra, 1.1.23: viśeṣāpekṣo vimarśaḥ saṃśayaḥ   =   doubt is thinking to and fro, looking for the distinguishing mark
+moha | delusion | Not knowing how things are. To end it is what a treatise is for (2.5); it is the root of the faults (2.212).
+      Manorathanandin, on 2.198: sa ca mohaḥ sattvagrahaḥ   =   and this delusion is the belief that there is a living being
+śāstra | treatise | A teacher's work, and the doctrine in it. In a debate nobody is bound to all that his treatise says (4.42, 4.53).
+tattva | truth, how things are; being the same | The second sense stands beside anyatva, being another: is a universal the same as the thing, or another (3.29, 3.32)?
+
+# Perceiving
+pratyakṣa | perception | Free of conception, as everybody can find in himself (3.123). It shows the particular (3.75). Four kinds are treated: of the senses, of the mind, self-awareness, and that of yogins.
+      Dharmakīrti, Nyāyabindu, 1.4: tatra pratyakṣaṃ kalpanāpoḍham abhrāntam   =   perception is free of concepts and not mistaken
+      Dharmottara, on Nyāyabindu 1.3: pratigatamāśritamakṣam   =   "praty-akṣa": gone to the sense, resting on the sense
+indriya, akṣa | sense | The eye and the others; the inner sense is manas (3.125, 3.136).
+manas, mānasa | mind; mental | The inner sense, and a perception that follows directly on one of the outer senses (3.239, 3.243).
+      Dharmakīrti, Nyāyabindu, 1.9: svaviṣayānantaraviṣayasahakāriṇendriyajñānena samanantarapratyayena janitaṃ tanmanovijñānam   =   mental perception is brought forth by the sense cognition as the condition just before it, together with the object that follows at once on the object of the sense
+svasaṃvedana, svasaṃvitti, svasaṃvid, ātmasaṃvid, svavid | self-awareness | That every cognition, and every pleasure and pain, is aware of itself without a second cognition (3.249, 3.329, 3.332).
+      Dharmakīrti, Nyāyabindu, 1.10: sarvacittacaittānām ātmasaṃvedanam   =   all states and stirrings of the mind are aware of themselves
+      Manorathanandin, on 3.329: tathā dhīḥ paranirapekṣā prakāśātmanotpannā prakāśamānā'tmavedinīti upacārāducyate   =   in the same way the cognition arises as something that shines, without depending on anything else, and shining so it is said to be aware of itself: a transferred way of speaking
+yogin | yogin | Somebody who sees the truths directly because he has gone over them in his mind for a long time (3.281, 3.286).
+      Dharmakīrti, Nyāyabindu, 1.11: bhūtārthabhāvanāprakarṣaparyantajaṃ yogijñānaṃ   =   the cognition of a yogin comes at the very end of the increase in practice on something true
+      Dharmottara, on Nyāyabindu 1.11: yogaḥ samādhiḥ   =   yoga is concentration
+bhāvanā | cultivation, meditation | Bringing something before the mind again and again until it stands there as if seen (3.281, 3.285, 2.253).
+      Dharmottara, on Nyāyabindu 1.11: bhāvanā punaḥ punaścetasi viniveśanam   =   practice is placing a thing in the mind again and again
+      Vasubandhu, on Abhidharmakośa 4.123: taddhi samāhitaṃ kuśalamatyarthaṃ cittaṃ vāsayati   =   cultivation is called so because what is wholesome and collected scents the mind through and through
+saṃvedana, saṃvitti, saṃvid, vedana | awareness | Being aware of something (3.320, 3.397).
+anubhava | experience | What a cognition is from inside (3.302, 3.326).
+darśana, dṛṣṭi | seeing; view | Seeing with the eye, and also the view that somebody holds, as in "view of a self" (3.335, 2.201).
+upalabdhi, upalambha | perceiving, being perceived | To exist is, for what can be seen, to be perceived (1.4, 4.263).
+anupalabdhi, anupalambha, anupalambhana | non-perception | That something is not perceived that would be seen if it were there: the third kind of reason (1.3, 1.30, 4.260).
+adarśana, adṛṣṭi | not seeing | Merely not having seen something. It proves nothing (1.13, 1.21, 1.31).
+smṛti | memory | Knows nothing new and so is no means of knowledge; proof that a cognition was aware of itself (3.422, 3.484).
+pratyabhijñāna | recognition | "This is that." It joins what was seen before with what is seen now and is no perception (3.118, 3.502).
+spaṣṭa, sphuṭa | vivid, clear | The mark of what is not conceived but seen, in dreams and fear as well (3.283, 3.299).
+timira, taimirika | the eye disease timira | It shows hairs, flies, or two moons where there are none; not blindness (3.293, 3.362, 3.404).
+      Manorathanandin, on 3.288: upaplavastimirā dyupaghātas   =   a disturbance (of the sense) is harm done to it, such as timira
+keśa | hairs | What somebody with the eye disease sees: an appearance without a thing (3.1, 3.7).
+pratyakṣābha | what looks like perception | Of four kinds, three of them thoughts and one a disturbance of the senses (3.288, 3.300).
+upaplava, viplava, upapluta | disturbance; disturbed | What makes a cognition show something that isn't so: illness, spells, grief, or the habit from without beginning of seeing two sides in every cognition (3.212, 3.218, 3.282, 3.361).
+      Manorathanandin, on 3.212: pratibhāsa upaplavo na satyaḥ   =   this appearance is a disturbance; it is not true
+alāta | firebrand | Whirled about it shows a circle of fire. Is the circle seen or joined together by the mind (3.135, 3.140)?
+
+# Thinking and naming
+kalpanā | conception | A cognition joined with a name (3.123, 3.132, 3.174). A baby does not have it yet (3.141).
+      Dharmakīrti, Nyāyabindu, 1.5: abhilāpasaṃsargayogyapratibhāsā pratītiḥ kalpanā   =   a conception is a cognition whose appearance can be joined with words
+      Dharmakīrti, 3.287: śabdārthagrāhi yad yatra taj jñānaṃ tatra kalpanā   =   a cognition that grasps the meaning of a word is, as to that meaning, conception
+vikalpa | conceptual thought; alternative | The same; also one of the choices into which a question is divided (3.75, 4.276).
+śabda | word; sound | In chapter 1 words and their meaning, and sound as the thing whose impermanence is proved (1.59, 1.213).
+śruti | word; hearing; the Veda | "What is heard": the sound of a word (1.91, 1.137), or the Veda (1.318).
+dhvani | sound; word | The sound of the voice, often for "word" (1.96, 3.486).
+abhidhāna, abhidhāyaka, abhidheya | expressing; what expresses; what is expressed | What a word says (1.93, 3.11).
+vācaka, vācya | what expresses; what is meant | Of the word and of its meaning (1.157, 1.185, 2.102).
+abhilāpa, abhijalpa | speech; words within the mind | The words that go along with a thought (2.91, 3.249).
+saṃketa, samaya | convention | The agreement what a word stands for. It is made with a purpose, and it cannot be made for what is seen only once (1.92, 1.110, 3.249).
+      Manorathanandin, on 1.92: saṃketitamarthaṃ śabdāduccaritāt pratipadyeyamiti saṃketagrahaṇaṃ   =   one learns a convention so as to understand the agreed thing when the word is spoken
+vivakṣā | what the speaker wants to say | A word proves only this for certain, not the thing (1.213, 1.327, 2.16).
+      Manorathanandin, on 2.2: vaktṛrvyāpāro vivakṣā   =   what the speaker does is: want to say something
+samāropa, āropa, adhyāropa | superimposition | Laying over a thing what does not belong to it, as silver over mother-of-pearl; words and inference take it away (1.49, 1.57).
+apoha, anyāpoha | exclusion; exclusion of what is other | What a word means: not a thing nor a universal, but that everything else is shut out. "Cow" says "not what is not a cow" (1.47, 3.164, 3.169).
+      Karṇakagomin, on 1.47: apohyate'neneti kṛtvā   =   "exclusion" is that by which something is excluded (the form in thought that is laid upon the thing outside)
+      Karṇakagomin, on 1.47: yadvāpohyatesminnityapohaḥ svalakṣaṇaṃ   =   or that from which something is excluded: the particular
+vyāvṛtti, vyāvṛtta | being set apart; set apart | By its own nature every thing is set apart from all others, those of its own kind too (1.40, 1.41). A word goes with one such difference.
+      Dharmakīrti, 1.40: svabhāvaparabhāvābhyāṃ yasmād vyāvṛttibhāginaḥ   =   because they are set apart from what is like them and from what is not
+vyavaccheda | ruling out | What a word or an "only" shuts out (1.96, 4.190, 4.192).
+viccheda | separation, cutting off | (1.131, 3.153).
+bheda, abheda | difference; no difference | Being another, and being set off (1.41, 1.177, 4.183).
+bhinna, abhinna | different; not different | (1.107, 1.170).
+saṃvṛti, sāṃvṛta | covering; conventional | The thought "covers" the differences of things with one form of its own (1.68, 1.69). What exists only in this way exists by convention (3.3).
+      Dharmakīrti, 1.68: pararūpaṃ svarūpeṇa yayā saṃvriyate dhiyā   =   the cognition by which the form of others is covered with its own form
+      Vasubandhu, on Abhidharmakośa 6.4: yasminnavayavaśo bhinne na tadbuddhirbhavati tat saṃvṛtisat   =   if one breaks it into parts and the idea of it is gone, it is there by convention
+      Manorathanandin, on 1.68: svarūpeṇa svapratibhāsena pareṣāṃ svalakṣaṇānāṃ rūpaṃ sarvvato vyāvṛttaṃ saṃvriyate pracchādyate sā buddhiḥ saṃvṛtirucyate   =   the form of the particulars, set apart from everything, is covered and hidden by the cognition's own form, its own appearance: this cognition is called "saṃvṛti," covering
+      Vasubandhu, Abhidharmakośa 6.4: yatra bhinnena tadbuddhiranyāpohe dhiyā ca tat / ghaṭārthavatsaṃvṛtisat paramārthasadanyathā   =   if one no longer has the idea of a thing once it is broken, or once one takes the other things (its qualities) away in thought, it is there by convention, like a pot or like water; otherwise it is there in the highest sense
+      Manorathanandin, on 3.3: tat saṃvṛtisat proktaṃ kalpanāmātravyavahāryatvāt   =   it is said to be there by convention, because one deals with it by conception alone
+paramārtha, paramārthasat | in the highest sense; truly real | What is capable of effective action (3.3), in contrast to what is only conceived (1.86, 4.182).
+pratyavamarśa | judging to be the same | One and the same thought "this is a cow" that different things call forth; from this they count as one (1.73, 1.109, 3.162).
+upādhi, viśeṣaṇa | qualification; qualifier | What a word adds to a thing (1.52, 3.145).
+viśeṣya | what is qualified | (4.191).
+
+# What there is
+vastu, avastu | real thing; what is not real | A real thing does something (1.166, 3.50).
+bhāva | thing; existence | (1.40, 1.166).
+abhāva | absence; what does not exist | (1.185, 3.65).
+sattā, sattva | existence | Being able to do something (1.187, 1.269). In chapter 2 sattva also means a living being.
+svabhāva | nature | What a thing is by itself. As a reason it is a property that is nothing apart from what it proves (1.2, 1.40, 1.167). Beside parabhāva it is a thing of the same kind, beside those of another kind (1.40).
+svarūpa, rūpa | own form; form, color | (1.68, 3.8, 3.425).
+svalakṣaṇa | the particular | A thing as it is by itself, unlike all others, the object of perception (3.1, 3.3, 3.51). Words don't reach it (1.92).
+      Dharmakīrti, Nyāyabindu, 1.13: yasyārthasya saṃnidhānāsaṃnidhānābhyāṃ jñānapratibhāsabhedas tat svalakṣaṇam   =   if it makes a difference to how the cognition looks whether the thing is near or far, the thing is a particular
+      Dharmottara, on Nyāyabindu 1.12: svamasādhāraṇaṃ lakṣaṇaṃ tattvaṃ svalakṣaṇam   =   its own mark, shared with nothing: that is what it is, the particular
+      Dharmakīrti, Nyāyabindu, 1.14: tad eva paramārthasat   =   it alone is there in the full sense
+sāmānyalakṣaṇa | the general | What is thought as common to many; it does nothing (3.1, 3.3).
+      Dharmakīrti, Nyāyabindu, 1.16: anyat sāmānyalakṣaṇam   =   whatever else (does not do so) is general
+      Dharmottara, on Nyāyabindu 1.16: samāropyamāṇaṃ hi rūpaṃ sakalavahnisādhāraṇam   =   for the form that is laid upon it (by thought) is shared by all fires
+sāmānya, jāti | universal; the general | For the Nyāya and Vaiśeṣika schools a lasting thing in all cows; for Dharmakīrti only a common difference (1.75, 1.147, 1.166). jāti can also mean birth.
+      Nyāyasūtra, 2.2.69: samānaprasavātmikā jātiḥ   =   (the school of logic:) a universal is what gives rise to one and the same idea
+      Manorathanandin, on 3.27: niḥsvabhāvāpyanugāmipratyayahetuḥ sāmānyaṃ   =   (being set apart from what is not such,) although it has no nature of its own, is the ground of the idea that recurs: that is the universal
+vijātīya, sajātīya | of another kind; of the same kind | (1.41, 3.205).
+vyakti | individual; manifestation | One cow of all cows (1.71, 1.150); of the Veda, that a sound becomes audible (1.261).
+      Nyāyasūtra, 2.2.67: vyaktir guṇaviśeṣāśrayo mūrtiḥ   =   an individual is a body that bears particular qualities
+viśeṣa | distinction; particular | (1.58, 1.170).
+asādhāraṇa, sādhāraṇa | unshared; shared | (4.114, 4.120).
+bāhya | outside, external | A thing apart from the cognition of it (3.333, 3.341).
+paramāṇu, aṇu | atom | (2.86, 3.196, 3.321).
+sthūla | extended | What appears as large and is in no atom (3.211, 3.321).
+
+# The proof and its members
+anumāna, anumā | inference | Knowing a thing through a sign that cannot be without it (3.62, 4.2).
+      Dharmakīrti, Nyāyabindu, 2.3: trirūpāl liṅgād yad anumeye jñānaṃ tad anumānam   =   inference is the cognition of what is to be inferred, from a mark with three features
+svārtha, parārtha | for oneself; for others | Inference for oneself is a cognition; inference for others is a proof put into words. Of the Buddha parārtha means "for the good of others" (2.138).
+pakṣa | thesis | What somebody wants to prove: a subject with a property (4.28, 4.149). In pakṣadharma it is the subject alone.
+      Manorathanandin, on 1.1: pakṣo dharmidharmasamudāyonumeyaḥ   =   the thesis is what is to be inferred: the subject together with the property
+      Manorathanandin, on 1.1: tadekadeśatvādupacāreṇa dharmī pakṣa uktaḥ   =   because the subject is a part of it, it too is called "pakṣa," in a transferred sense
+      Dharmakīrti, Nyāyabindu, 3.38: svarūpeṇaiva svayamiṣṭo 'nirākṛto nirdeśyaḥ pakṣa   =   the thesis is what is to be stated just as it is, what the speaker himself means, and what is not refuted
+pratijñā | thesis; stating the thesis | The thesis put into words. It proves nothing by itself (4.16, 4.24, 4.149).
+      Nyāyasūtra, 1.1.33: sādhyanirdeśaḥ pratijñā   =   the thesis is the statement of what is to be proved (the definition that Dharmakīrti attacks in 4.164 to 172)
+dharmin | subject | The thing about which something is to be proved (1.188, 4.136).
+dharma | property | What belongs to a subject. In chapter 2 also the quality of a living being (2.215). Not the Buddhist teaching.
+sādhya | what is to be proved | The point that the speaker wants to establish (4.28, 4.29).
+sādhana | proof; means | The words that prove, or what brings something about; of the Buddha the practice that made him what he is (2.7, 2.34, 4.6).
+hetu | reason; cause | In a proof the reason, in the world the cause. The Tibetan keeps the two apart (gtan tshigs, rgyu), and so does this book (1.1, 2.24).
+      Nyāyasūtra, 1.1.34: udāharaṇasādharmyāt sādhyasādhanaṃ hetuḥ   =   the reason is what proves the thing to be proved by its likeness to the example
+liṅga | sign; reason | That from which something is inferred (1.129, 3.81).
+gamaka, gamya | what makes known; what is made known | (1.192, 3.60).
+dṛṣṭānta, udāharaṇa | example | A case outside the subject in which the connection can be seen (1.27, 4.120).
+      Nyāyasūtra, 1.1.25: laukikaparīkṣakāṇāṃ yasminn arthe buddhisāmyaṃ   =   an example is something on which plain people and those who examine things think alike
+hetvābhāsa | what only looks like a reason | (1.1, 4.62).
+      Manorathanandin, on 1.1: hetuvadābhāsanta iti hetvābhāsā   =   they look like reasons: "hetvābhāsa"
+siddha, asiddha | established; not established | Known to be so by both sides, or not (1.15, 1.186).
+bādhā, bādhana, bādhaka | refutation; what refutes; hindrance | A thesis is refuted when a means of knowledge shows the opposite (4.92, 4.98). Of two states of mind: one hinders the other or drives it out (1.49, 2.129, 2.210).
+abhyupagama, upagama | acceptance | What somebody accepts as part of his teaching (4.5, 4.43).
+iṣṭa | meant, accepted; wanted | The thesis is what the speaker means, said or unsaid (4.28).
+prasaṅga | unwanted consequence | What would follow if the opponent were right (4.12).
+      Manorathanandin, on 4.12: parakalpitaiḥ sādhanaiḥ prasaṅgaḥ kriyate   =   with proofs that the other side has thought up one shows them an unwanted consequence
+nyāya, yukti | reasoning; rule | (1.150, 2.140, 4.51).
+ācārya | the Master | Dignāga, whose work Dharmakīrti explains and defends.
+
+# When a reason proves
+pakṣadharma | property of the subject | The first thing asked of a reason: that the subject has it (1.1).
+sapakṣa | similar case | Something other than the subject that has what is to be proved (4.238, 4.243).
+      Dharmakīrti, Nyāyabindu, 2.7: sādhyadharmasāmānyena samāno 'rthaḥ sapakṣaḥ   =   a similar case is a thing that is alike in having the property to be proved
+vipakṣa | dissimilar case; opposite | Something that lacks what is to be proved (1.12, 1.15). In chapter 2 the state of mind that is opposed to another (2.129).
+anvaya | co-presence | Where the reason is, there is what is to be proved (1.28, 1.290).
+      Manorathanandin, on 1.1: vyāpyasad‏bhāve vyāpakasya satvaniyamasyānvayarūpatvāt   =   co-presence is the rule that what pervades is there when the pervaded is there
+vyatireka | co-absence | Where what is to be proved is not, the reason is not (1.14, 1.28, 1.290). Elsewhere "being separate" (2.63).
+vyāpti, vyāpta | pervasion; pervaded | One property pervades another if it is found wherever the other is (1.1, 1.192). A word that would pervade a thing would take in the whole of it (1.51).
+      Manorathanandin, on 1.1: vyāpye sati vyāpakasyāvaśyambhāvastasya vyāptiḥ   =   where the pervaded is, there the pervading must be: that is its pervasion
+vyāpaka, vyāpya | what pervades; what is pervaded | (1.192, 3.98).
+avinābhāva | that one does not occur without the other | It rests on a real tie, either cause and effect or having the same nature, and not on having seen the two together (1.1, 1.31).
+      Manorathanandin, on 1.2: avinābhāvi vinā na bhavatīti   =   "avinābhāvin": it does not occur without it
+      Arcaṭa, on the Hetubindu: satyeva hi sādhyadharme bhāvo hetoravinābhāva ucyate   =   that the reason is there only if the property to be proved is there, this is called "avinābhāva"
+nāntarīyaka | inseparable from | The same (1.213, 4.246).
+      Manorathanandin, on 1.213: nāntarīyakatāyā avinābhāvasyābhāvād   =   "nāntarīyakatā" is: not occurring without it
+pratibandha | tie | The bond that makes a sign certain; without it a reason may fail (1.8, 3.82, 4.203). Also an obstacle (2.190).
+      Dharmakīrti, Nyāyabindu, 2.19: svabhāvapratibandhe hi satyartho 'rtha gamayet   =   for one thing can make another known only if it is tied to it by its nature
+      Vinītadeva, on Nyāyabindu 2.19: svabhāvena= svarūpeṇa pratibandhaḥ svabhāvapratibandha   =   a tie by its nature, by what it itself is
+niyama, niyata | restriction, fixed rule; restricted, fixed | That something is so in this case only, or always (1.1, 1.31, 3.304).
+tādātmya | having that nature | The one tie: a śiṃśapā tree is by nature a tree (3.360).
+tadutpatti, utpatti | arising from it; arising | The other tie: smoke arises from fire (3.323, 1.34).
+vyabhicāra, avyabhicāra | deviating; not deviating | A reason deviates if it also occurs where what is to be proved is not (1.13, 1.191).
+anaikāntika | inconclusive | (1.8).
+śeṣavat | leaving something open | A reason that has only not been seen to fail (1.11, 1.14, 4.146).
+      Dharmakīrti, 1.14: yasyādarśanamātreṇa vyatirekaḥ pradarśyate / tasya saṃśayahetutvāc cheṣavat tad udāhṛtam   =   if the co-absence is shown merely by the fact that one has not seen (the contrary), then, because it leaves doubt, the reason is called "leaving something open"
+viruddha | contradictory | A reason that proves the opposite (1.191); a thing that excludes another (1.4).
+viruddhāvyabhicārin | contradictory and yet not deviating | Two reasons for opposite things, each good by itself (4.65, 4.117).
+virodha | conflict | Of two things that cannot be together (1.20, 2.212).
+
+# The kinds of reason, affirming and denying
+kārya | effect; what is to be done | The effect proves its cause, as smoke proves fire (1.2, 1.34).
+kāraṇa | cause | A cause does not prove its effect, for something may hinder it (1.8).
+dṛśya, adṛśya | what can be seen; what cannot be seen | Not seeing it proves that a thing is absent only if it could be seen (1.4, 4.261, 4.276).
+      Dharmakīrti, Nyāyabindu, 2.13: upalabdhilakṣaṇaprāptirupalambhapratyayāntarasākalpaṃ svabhāvaviśeṣaśca   =   a thing can be seen if all the other conditions of seeing are complete and it is itself of such a kind
+atīndriya, parokṣa | beyond the senses; out of sight | (1.199, 3.61, 2.132).
+niṣedha, pratiṣedha | denial | (3.85, 4.226).
+vidhi | affirmation | (4.225, 4.232).
+nivṛtti | absence; ceasing | (1.18, 1.163, 4.222).
+pravṛtti | activity; setting out; application of a word | (2.3, 1.111).
+paryudāsa | denying by affirming something else | (4.262).
+nipāta, eva | particle; "only" | What it shuts out depends on the word with which it goes (4.190, 4.191).
+
+# Cause and effect
+upādāna | material cause | That out of which something goes on as itself, as one moment of mind out of the one before (2.61, 2.164). Also: what a word or thought rests on.
+sahakārin | helping cause | A cause beside the material one (2.62, 1.164).
+pratyaya | condition; cognition | (3.217, 3.243; 1.58).
+samanantara, samanantarapratyaya | the cognition just before | Every cognition arises from the one before it (3.243, 3.323).
+      Vasubandhu, on Abhidharmakośa 2.62: samaścāyamanantaraśca pratyaya iti samanantarapratyayaḥ   =   a condition that is of the same kind and comes immediately before
+sāmagrī | the full set of causes | No effect comes from one cause alone (1.8, 3.534, 4.249).
+śakti, sāmarthya | capacity | What a cause is able to do. It is the thing itself and nothing beside it (1.21, 2.161).
+yogyatā, yogya | fitness; fit | (1.329, 3.365, 4.111).
+upakāra, upakārin | help; what helps | A lasting thing that is not helped by anything needs nothing and waits for nothing (1.52, 1.144, 2.74).
+atiśaya | something more | (1.183, 1.220).
+ādhāra | support | (1.144, 2.66).
+āśraya | basis; support | Is the body the basis of the mind (2.34, 2.61)?
+kṣaṇa, kṣaṇika | moment; momentary | What exists is gone by the next moment (1.266, 4.284).
+      Vasubandhu, on Abhidharmakośa 4.2: ātmalābho'nantaravināśī   =   a moment is: coming to be and perishing right after it
+      Vasubandhu, on Abhidharmakośa 4.2: so 'syāstīti kṣaṇikam   =   what has this is momentary
+nāśa, vināśa | perishing | It has no cause and needs none (1.193, 1.269, 1.280).
+naśvara | perishable | (3.43, 4.281).
+nitya, anitya | permanent; impermanent | (1.231, 2.8, 2.254).
+krama | one after the other, sequence | (1.240, 3.198, 3.485).
+sakṛt, yugapad | at once | (3.133, 3.197).
+pariṇāma | transformation | (1.8).
+      Vasubandhu, on Abhidharmakośa 2.36: santateranyathātvam   =   transformation (for the Buddhists) is that the stream becomes different
+apekṣā, anapekṣa | depending; not depending | (1.194, 2.9, 4.283).
+saṃskāra | preparation; trace; what is conditioned | Three things: preparing a sense or a sound (1.254), the trace that practice leaves in the mind (2.79), and in saṃskāraduḥkhatā all that depends on causes (2.252).
+vāsanā | latent trace | What earlier cognitions leave in the mind and what awakens as a new one (1.205, 3.336, 3.395).
+      Yaśomitra, on Abhidharmakośa 2.36: śaktir bījaṃ vāsanety eko 'yam arthaḥ   =   "capacity," "seed," "trace": these mean one thing
+      Manorathanandin, on 2.158: rāgādervvāsanā'parāpararāgādijanikāḥ śaktayaḥ   =   the traces of desire and the rest are the capacities that bring forth ever new desire and so on
+santāna | stream | The row of moments that is called one mind or one person (2.114, 2.189).
+      Vasubandhu, on Abhidharmakośa 2.36: hetuphalabhūtastraiyadhvikāḥ saṃskārāḥ   =   a stream is: conditioned things of the past, the present, and the future, each the cause of the next
+
+# Body, mind, and birth
+citta, cetas | mind; thought | (2.45, 2.208).
+      Vasubandhu, on Abhidharmakośa 2.34: cittaṃ mano'tha vijñānamekārthaṃ   =   "citta," "manas," and "vijñāna" mean one thing
+      Vasubandhu, on Abhidharmakośa 2.34: cinotīti cittam   =   "citta," because it gathers
+buddhi, dhī, mati | cognition; mind | The words are used for one another and for jñāna. "Mind" where the lasting stream is meant, chiefly in chapter 2 (2.34, 2.129).
+jñāna | cognition | A single act of knowing (2.1, 3.302).
+vijñāna | cognition; consciousness | (2.112, 2.206).
+deha, śarīra, kāya | body | (2.34, 2.73).
+prāṇa, prāṇāpāna | breath; breathing in and out | The body lives by it; does the mind come from it (2.51, 2.104)? In chapter 4 the sign from which others infer a self (4.208, 4.216).
+bhūta, mahābhūta | element; what is, what has become | Earth, water, fire, air (2.158, 2.162). bhūta also means "true, real" (2.7, 3.285).
+      Vasubandhu, Abhidharmakośa 1.12: bhūtāni pṛthivīdhāturaptejovāyudhātavaḥ   =   the elements are earth, water, fire, and wind
+doṣa | fault; humor | The faults of the mind are desire, hatred, delusion (1.222, 2.218). In medicine the three humors wind, bile, and phlegm (2.54, 2.148).
+janman, punarbhava, bhava | birth; being born again; existence | (2.35, 2.117, 2.181).
+sandhi, pratisandhi, pratisandhāna | joining on | Of one life to the next (2.36, 2.45).
+abhyāsa | practice, repetition | Compassion grows with it and has no limit, unlike a leap (2.34, 2.120, 2.131).
+sātman, sātmatā, sātmībhāva | becoming one's nature | (1.220, 2.129, 2.206).
+laṅghana | leaping | However much one practices, a leap has its limit (2.120, 2.127).
+
+# The Buddha
+bhagavat | the Blessed One | The usual English name; the word means "the revered one, who has greatness" (2.7).
+      Amarakośa, names of the Buddha, 1.1.13: sugato buddho dharmarājastathāgataḥ   =   "the one gone well," "the awakened one," "king of the law," "the one thus gone," ... "bhagavān": names of the Buddha
+      Sarvānanda, on Amarakośa 1.1.13: ṣaṇṇāṃ bhaga iti śrutiḥ   =   greatness, firmness, renown, splendor, and so on: these six are called "bhaga"; whoever has them is "bhagavān"
+śāstṛ | teacher | One of the four names in the opening verse of Dignāga's work that chapter 2 explains (2.132, 2.138).
+      Manorathanandin, on 2.138: upāyābhyāsa evāyaṃ śāsanaṃ mataṃ tādarthyāt   =   this very practice of the means counts as the teaching, because it is done for its sake
+sugata | the one who has gone well | "Well" in three senses: praiseworthy, for good, and completely (2.139).
+      Dharmakīrti, 2.139: hetoḥ prahāṇaṃ triguṇaṃ sugatatvam   =   "having gone well" is having done away with the cause, and that in three respects
+      Manorathanandin, on 2.139: suśabdasya trividho'rthaḥ praśastatā surūpavat | apunarāvṛttiḥ anaṣṭajvaravat | niḥśeṣatā ca apūrṇṇaghaṭavat   =   "su-" says three things: that it is praiseworthy, as in "su-rūpa," good-looking; that there is no coming back, as when a fever is gone for good; that nothing is left out, as when a jar is full to the brim (the print has a- for su- in the last two examples)
+tāyin, tāya | protector; protecting | He protects by telling the way that he has seen himself (2.145).
+      Dharmakīrti, 2.145: tāyaḥ svadṛṣṭamārgoktiḥ   =   protecting is telling the way that one has seen oneself
+      Manorathanandin, on 2.145: svayaṃ dṛṣṭasya mārggasyokterdeśanā tāyaḥ   =   to teach the way that he has seen himself, that is the protecting
+      Manorathanandin, on 2.145: tayā hi sattvān tāyate tadyogāt tāyitvaṃ   =   for by it he protects living beings, and therefore he is a protector
+karuṇā, kṛpā, dayā | compassion | It made him a means of knowledge (2.34, 2.129, 2.131, 2.195).
+      Manorathanandin, on 2.34: duḥkhāduḥkhahetośca samuddharaṇakāmatā karuṇā   =   compassion is the wish to lift others out of suffering and out of its cause
+parārtha | the good of others | (2.138, 2.146, 2.282).
+
+# Suffering and liberation
+satyacatuṣṭaya, catuḥsatya | the four truths | Suffering, its origin, its ceasing, and the way (2.146, 2.270).
+duḥkha | suffering; pain | "Suffering" as the first truth (2.147, 2.252), "pain" as a feeling beside pleasure (3.457).
+      Vasubandhu, on Abhidharmakośa 7.13: pratyayādhīnatvādanityam   =   impermanent, because it depends on conditions
+      Vasubandhu, on Abhidharmakośa 7.13: ṣīḍātmakatvāt duḥkham   =   suffering, because its nature is to press (the print has ṣīḍā- for pīḍā-)
+      Vasubandhu, on Abhidharmakośa 7.13: pratikūlabhāvāt / duḥkham   =   suffering, because it goes against us
+sukha | happiness, pleasure | (2.152, 3.251).
+skandha | aggregate | The five groups that make up what we call a person (2.147).
+      Vasubandhu, on Abhidharmakośa 1.20: rāśyarthaḥ skandhārthaḥ   =   "skandha" means a heap
+      Manorathanandin, on 2.147: rūpavedanāsaṃjñāsaṃskāravijñānākhyāḥ pañca skandhāḥ   =   there are five aggregates: form, feeling, naming, what is conditioned, and consciousness
+nirodha | ceasing | The third truth (2.285).
+      Vasubandhu, on Abhidharmakośa 7.13: akndhoparamatvāt nirodhaḥ   =   "ceasing," because the aggregates come to rest (the print has akndha- for skandha-)
+mārga | way | The fourth truth (2.205).
+      Vasubandhu, on Abhidharmakośa 7.13: gamanārthena mārgaḥ   =   "way," because one goes by it
+ātman | self | The lasting self that others teach. Often the word only means "itself, nature" (2.191, 2.217, 2.219).
+      Manorathanandin, on 2.257: karttā bhoktā cātmocyate   =   the self is said to be the one who acts and who enjoys or suffers
+      Vātsyāyana, of the school of logic, on Nyāyasūtra 1.1.9: tatrātmā sarvasya draṣṭā sarvasya bhoktā sarvajñaḥ sarvānubhāvī   =   the self is what sees everything, enjoys everything, knows everything, experiences everything
+satkāyadarśana, satkāyadṛṣṭi | the view that there is a self | It is delusion and the root of all faults (1.223, 2.199, 2.213).
+      Vasubandhu, on Abhidharmakośa 5.7: ātmadṛṣṭirātmīyadṛṣṭirvā satkāyadṛṣṭiḥ   =   the view "I" or the view "mine" is the view of a real self
+      Vasubandhu, on Abhidharmakośa 5.7: sīdatīti sat | cayaḥ kāyaḥ saṃghātaḥ skandha ityarthaḥ   =   "sat" is what breaks up; "kāya" is a pile, an aggregate
+sattvadarśana, sattvadṛṣṭi | the view of a living being | The same, inborn in us (2.201).
+ātmīya | what is one's own | (2.227, 2.255).
+nairātmya | that there is no self | (2.136, 2.140, 4.208).
+      Vasubandhu, on Abhidharmakośa 7.13: ātmadṛṣṭivipakṣeṇānātmā   =   "not a self" is said against the view of a self
+śūnyatā | emptiness | That there is no self in things (2.215, 2.253), and that a cognition is empty of the two sides, grasped and grasping (3.213).
+      Vasubandhu, on Abhidharmakośa 7.13: ātmīyadṛṣṭivipakṣeṇa śūnyam   =   "empty" is said against the view that something is mine
+sneha | attachment | Love of oneself, from which craving comes (1.222, 2.217, 2.235).
+tṛṣṇā | craving | The cause of being born again (2.81, 2.189, 2.254).
+      Manorathanandin, on 2.190: uktā tṛṣṇaiva tayaiva santānasya pañcaskandhasantateḥ preraṇāt   =   only craving is named (as the origin), because it is craving that drives the stream of the five aggregates on
+rāga | desire, passion | (1.12, 2.152).
+      Manorathanandin, on 2.151: sukhādrāgaḥ duḥkhād dveṣaḥ   =   from pleasure comes desire, from pain hatred
+dveṣa | hatred | (1.222, 2.219).
+vairāgya, virakta | freedom from desire; free from desire | (2.226, 2.237, 2.250).
+kleśa | affliction | (2.275, 2.277).
+mala | stain | Desire and the rest; the mind itself is clear (2.208).
+āsrava | defilement | (1.220).
+avidyā, ajñāna | ignorance | Not a mere lack of knowledge but a wrong view (2.213).
+      Vasubandhu, Abhidharmakośa 3.28: vidyāvipakṣo dharmo'nyo'vidyā'mitrānṛtādivat   =   ignorance is something of its own, the opposite of knowledge, as an enemy (a-mitra) is the opposite of a friend and not just "no friend"
+      Manorathanandin, on 2.190: noditamajñānamavidyā mohāparasaṃjñakaṃ   =   "not knowing," that is, ignorance, also called delusion
+mokṣa, mukti | liberation | (2.191, 2.253).
+      Manorathanandin, on 2.191: na hi saṃsārīṃ kaścidasti | kintu duḥkhaṃ kevalaṃ hetubalātpravartate   =   for there is nobody who goes from birth to birth; there is only suffering, which goes on by the force of its causes
+bandha | bondage | (2.202, 2.204).
+karman | karma; action; object of an action | What somebody has done, as a cause of rebirth (2.190, 2.272). In grammar the object (3.301).
+      Vasubandhu, Abhidharmakośa 4.1: cetanā tatkṛtaṃ ca tat   =   it is intention, and what is done from it
+      Manorathanandin, on 2.190: janmanimittaṃ karmāpi hetutve'pi noktaṃ   =   karma, too, brings about birth; though it is a cause, it is not named here
+dīkṣā | initiation | A rite of the Śaivas that is said to set free (2.265, 2.267).
+tapas | austerity | (2.275, 2.276).
+īśvara | God | The maker of the world, who is refuted (2.8, 2.10, 2.183).
+      Vātsyāyana, of the school of logic, on Nyāyasūtra 4.1.21: guṇaviśiṣṭam ātmāntaram īśvaraḥ   =   God is another self, distinguished by qualities
+      Yogasūtra, 1.24: kleśakarmavipākāśayair aparāmṛṣṭaḥ puruṣaviśeṣa īśvaraḥ   =   God is a special person, untouched by the afflictions, by karma, its ripening, and its traces
+pradhāna, prakṛti | primal matter; the original state | The first cause of the world in the Sāṃkhya school (2.148, 3.38). Elsewhere pradhāna is what comes first or matters most (2.3).
+      Sāṃkhyakārikā, 3: mūlaprakṛtir avikṛtir   =   matter at the root is not a transformation of anything
+
+# Scripture and the Veda
+āgama | scripture; what is handed down | It can be relied on where it is borne out by perception and inference (1.213, 1.215, 4.3, 4.92).
+      Nyāyasūtra, 1.1.7: āptopadeśaḥ śabdaḥ   =   the word (as a means of knowledge) is the teaching of somebody who can be relied on
+veda | Veda | (1.317, 1.340).
+apauruṣeya | not made by a person | What the Mīmāṃsā school says of the Veda (1.224, 1.239).
+      Śabara, on Mīmāṃsāsūtra 1.1.5: apauruṣeyaḥ śabdasyārthena saṃbandhas   =   the relation of a word to its meaning was not made by a person
+puruṣa | person, human being | (1.224, 1.226).
+āpta, āptavāda | somebody who can be relied on; his word | (1.216, 4.93).
+      Vātsyāyana, on Nyāyasūtra 1.1.7: āptaḥ khalu sākṣātkṛtadharmā yathādṛṣṭasyārthasya cikhyāpayiṣayā prayukta upadeṣṭā   =   somebody who can be relied on has seen the thing with their own eyes and teaches it because they want to make it known as they saw it
+mantra, tantra | mantra; tantra | Their effect comes from the one who made them (1.292, 1.309).
+      Dharmakīrti, his own commentary on chapter 1: satya-tapaḥ-prabhāvavatāṃ samīhita-artha-sādhanaṃ vacanam   =   a mantra is nothing else than what people of truthfulness, austerity, and power have said, and it brings about what is wished for
+varṇa | speech sound | (1.240, 1.247, 3.492).
+pada | word | (1.240, 1.305).
+vākya | sentence | (1.247, 1.259, 4.192).
+ānupūrvī | order | Of the sounds in a word (1.259, 1.304).
+sphoṭa | sphoṭa | What the grammarians say carries the meaning of a word, one and undivided (1.268).
+vyañjaka, vyaṅgya | what makes manifest; what is made manifest | As a lamp does a pot (1.156, 3.477).
+prasiddhi, prasiddha | what is generally accepted | (1.319, 1.321).
+loka | people, the world | (1.319, 4.55, 4.122).
+svarga | heaven | (1.318, 1.320).
+      Śabara, on Mīmāṃsāsūtra 6.1.2: prītiḥ svarga iti, na dravyam   =   heaven is joy, not a thing
+snāna | ritual bathing | (1.340, 4.107).
+jātivāda | pride of birth | (1.340).
+
+# The cognition and its object
+viṣaya, gocara | object; range | (3.9, 3.148, 3.314).
+artha | thing; object; meaning; purpose | Four senses; the context decides (2.2, 3.320, 4.13).
+ākāra | form; aspect | The form that the object has in the cognition (3.334, 3.367). In chapter 2 the sixteen aspects of the four truths (2.271).
+pratibhāsa, avabhāsa, ābhāsa, nirbhāsa | appearance | (3.130, 3.212, 3.221).
+sārūpya, tādrūpya | likeness; having its form | What makes a cognition the cognition of just this thing (3.305, 3.320, 3.442).
+grāhya, grāhaka | what is grasped; what grasps | The two sides that every cognition seems to have (3.212, 3.215, 3.331, 3.353).
+      Manorathanandin, on 3.212: paricchedādanyoyaṃ bhāgo grāhyo nīlādirbbahiḥsthita ivābhāti   =   this part, other than the determining, is what is grasped, blue and so on; it looks as if it stood outside
+grahaṇa, graha | grasping | (1.52).
+ālambana | object, what it rests on | (3.458, 3.459).
+pariccheda, adhigati | determining; coming to know | (3.212, 3.306, 3.363).
+kriyā, karaṇa, sādhakatama | action; instrument; the most effective means | (3.301, 3.311, 3.318).
+kāraka | factor of an action | Whatever has a part in an action (3.311, 3.319).
+citra | many-colored | If one cognition shows many colors, is it one (3.200, 3.208, 3.221)?
+prakāśa | light; shining | A lamp lights itself up, and so does a cognition (3.329, 3.480).
+pradīpa, dīpa | lamp | (3.57, 3.329).
+nīla | blue | The example of an object (3.201, 3.328).
+sahasaṃvitti | that they are always perceived together | Blue and the cognition of blue are never perceived one without the other, so they are not two (3.387, 3.397).
+anavasthā | infinite regress | (2.24, 3.474, 4.217).
+
+# Wholes, qualities, words of the other schools
+avayavin, avayava | whole; part | The whole as one thing more beside its parts (2.86, 4.153).
+dravya, guṇa | substance; quality | Two of the categories of the Vaiśeṣika school (4.152, 2.68). guṇa is also any property of a thing (1.44, 1.45), or a good quality (2.128, 2.222).
+      Vaiśeṣikasūtra, 1.1.14: kriyāvad guṇavat samavāyikāraṇam iti dravyalakṣaṇam   =   the mark of a substance: it moves, it has qualities, and it is that in which (effects) inhere
+samavāya | inherence | How a quality, a universal, or a whole is said to be in its place (2.69, 3.149, 4.155).
+      Vaiśeṣikasūtra, 7.2.29: iheti yataḥ kāryakāraṇayoḥ sa samavāyaḥ   =   that by which one says "in this there is that" of effect and cause is inherence
+saṃyoga | contact | (2.89, 2.91).
+gurutva, gaurava | weight | (4.154, 4.157).
+tulānati | sinking of the scale | (4.154).
+ahrīka | the shameless ones | The Jainas whose monks go naked. They say that a thing is so and also not so (1.181).
+saṃkhyā | number; name | (2.91, 3.64).
+
+# Words used throughout
+sambandha, asambandha | relation; no relation | Between a word and what it means there is none in nature; people make it (1.226, 1.231). Between the reason and what it proves see "tie."
+lakṣaṇa | mark, definition | (3.51, 4.28, 4.121).
+nimitta, nibandhana | ground | That for which a word is used of a thing, and what brings something about (1.44, 1.158, 3.2).
+mukhya, gauṇa, upacāra | in its own sense; in a transferred sense; transferred use | A lion is a lion in the first sense, a brave man in the second (2.94, 3.36, 3.159).
+paryāya | synonym; turn | (1.51, 2.95, 3.73).
+arthāntara | another thing | (1.71, 1.269, 2.161).
+gati, pratīti, pratipatti | cognition, coming to know; way | gati is also "going, going on to another birth" (2.262, 3.55, 4.10).
+viveka, vivekin | being separate; separate | (3.222, 3.389). Also being free of something (1.49).
+viparyaya, viparīta | the opposite | (1.15, 2.192).
+vyāpāra | operation | What an instrument does. A cognition has none beside itself (3.308). Of a speaker: what he is out to do, his wanting to say something (2.2).
+abhiprāya | what somebody means | (1.213, 2.1, 2.6).
+saṃsthiti, vyavasthā, vyavasthiti | arrangement, being settled | How things are divided up in thought, as into instrument and result (3.315, 3.319, 3.364).
+vicāra, vicāraṇa, cintā | examination | Things fall apart when they are examined, but usage goes on without it (2.6, 3.334, 4.101).
+upāya, abhyupāya | means, way | (2.132, 2.138, 4.92).
+aṃśa, bhāga | part, aspect | A thing has no parts, only what we ask of it (1.43, 3.167, 3.170).
+bīja | seed | What something grows from, of thoughts as well (2.37, 2.126, 2.141).
+abhimāna, abhimata | accepted, held to be | (3.319).
+satya, mithyā | true; false | (1.224, 1.225, 3.55).
+vāda, vādin | doctrine; debater | (1.184, 4.60).
+siddhānta | doctrine of a school | (4.53, 4.54).
+nyūnatā | incompleteness | A fault of a proof from which something needed is left out (4.23).
+arthāpatti | what follows from it | If one of two things is said, the other is understood (1.28).
+      Vātsyāyana, on Nyāyasūtra 2.2.1: arthād āpattir arthāpattiḥ   =   "arthāpatti": something results from what was said
+arhat | arhat | Somebody who has done away with the faults and is not born again (2.45).
+khaḍga | the rhinoceros | Said of somebody who finds the way alone and for himself (2.138).
+      Manorathanandin, on 2.138: khaṅgaḥ pratyekabuddha ādiryasya śrāvakasya   =   "the rhinoceros" is the one who awakens for himself alone; "and the rest" are the disciples
+śaikṣa, aśaikṣa | in training; beyond training | (2.281).
+mahāmuni | great sage | The Buddha (2.138).
+jāḍya, dhāndhya | dullness | (1.340, 4.35, 4.223).
+ghaṭa | pot | The usual example of a thing (2.13, 3.6).
+dhūma, agni | smoke; fire | The usual example of effect and cause (1.34, 1.36, 4.57).
+saṃniveśa, saṃsthāna | shape | How the parts of a thing are put together. The opponents conclude from it that somebody made the world (2.10, 2.11).
+adhiṣṭhātṛ | who is in charge | Somebody who sets a thing to work and directs it (2.11).
+kāryasama | "the same as an effect" | Name of a false objection in the rules of debate, explained in the verse itself (2.14).
+pratyāsatti | closeness | What is thought to bring a word to certain things and not to others, or the seeing to what is seen (1.162, 3.324).
+vedya, vedaka | what one is aware of; what is aware | The two sides that people find in a cognition (3.330).
+prativedana | awareness, a different one each time | (3.320).
+anubhāvya | what is experienced | (3.327).
